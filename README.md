@@ -35,4 +35,4 @@ Net Alpha vs. NASI (Nairobi All Share Index)
 
 ## Latest Round
 
-- [Round #01 — Week 2 (14–18 December 2026)](2026-12-december/week-2-round-01-18-dec-2026/README.md)
+- [Round #01 — December 2026, Week 2 (14–18)](2026-12-december/week-2-round-01-18-dec-2026/README.md)
