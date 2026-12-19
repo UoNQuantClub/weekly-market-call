@@ -1,4 +1,4 @@
-# Weekly Market Call — Round #01 — December 2026, Week 2 (14–18)
+# Weekly Market Call — Round #01 — December 2026, Week 2 (14th–18th)
 
 ## 1. Round #01 Leaderboard
 
