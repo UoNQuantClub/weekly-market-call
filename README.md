@@ -1,9 +1,34 @@
-# Weekly Market Call
+📈 UoN Quant Club — Weekly Market Call
 
-Private workspace for the club's Saturday market-call scoring and virtual portfolio learning activity.
+The Weekly Market Call is a weekly forecasting and portfolio construction game run by the University of Nairobi Quantitative Finance Club (UoN Quant Club) for its members.
 
-Use this repository for the call's scoring rubric, methodology, and portfolio-analysis templates. Keep identifiable member submissions, individual scores, access credentials, and other private records out of public repositories. Use simulated positions only; do not store brokerage credentials or imply that the exercises are investment advice.
+Each week, members submit one stock pick and a 1-week % return prediction before the market closes. This is based on a monthly theme e.g NSE stocks e.t.c. At the end of the week, we score individual accuracy and aggregate all picks into Equal-Weighted and Factor-Weighted club portfolios benchmarked against the Nairobi All Share Index (NASI).
 
-## Verified results
+Factor-Weighted portfolio is based on a factor measured on a members performance and participation to club activities including bootcamps, competitions e.t.c.
 
-- [Week 2 — Round #01 (18 Dec 2026)](2026-12-december/week-2-round-01-18-dec-2026/)
+🎯 How to Play & Scoring (F_Active)
+Rule	Points
+Valid, on-time pick matching the month's theme	+1.0
+Correct direction (Up or Down)	+1.0
+Closest predictions on Saturday (1st / 2nd / 3rd)	+3.0 / +2.0 / +1.0
+Maximum weekly score	+5.0
+Fake or non-existent ticker	-1.0
+
+Note: Club Executives participate for benchmarking only and are excluded from scoring (0.0 points).
+
+📊 Portfolio Construction & Benchmarks
+
+Every round, member picks are aggregated into two live club portfolios:
+
+Equal-Weighted Portfolio: Each valid pick receives an equal weight (
+1
+/
+𝑁
+1/N).
+Factor-Weighted Portfolio: Each member's pick is weighted by their Combined Factor (0.5 × F_Active + 0.5 × F_Bootcamp).
+
+Both portfolios are evaluated on:
+
+Gross 1W Return
+Net 1W Return (after 4.20% round-trip NSE transaction fees, ~2.10% per side)
+Net Alpha vs. NASI (Nairobi All Share Index)
