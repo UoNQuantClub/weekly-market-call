@@ -22,6 +22,8 @@
 | **Factor-Weighted** (`50% Active + 50% Bootcamp`) | `-3.14%` | `-7.34%` | `-5.20%` |
 | **`NASI` Benchmark** | `-2.14%` | — | `0.00%` |
 
+> **Methodology note:** The chart below labels its factor weights as “by R1 F_Active,” while this table describes a 50% Active / 50% Bootcamp weighting. The underlying inputs are not included here, so the factor-weighted figures cannot be reconciled from this report alone; verify the weighting basis before comparing them.
+
 ---
 
 ## 3. Visual Breakdown

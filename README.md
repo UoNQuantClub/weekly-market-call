@@ -32,3 +32,7 @@ Both portfolios are evaluated on:
 Gross 1W Return
 Net 1W Return (after 4.20% round-trip NSE transaction fees, ~2.10% per side)
 Net Alpha vs. NASI (Nairobi All Share Index)
+
+## Latest Round
+
+- [Round #01 — 18 December 2026](2026-12-december/week-2-round-01-18-dec-2026/README.md)
