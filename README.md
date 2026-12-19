@@ -40,4 +40,4 @@ Both portfolios are evaluated on:
 
 | Period | Round | Date | Results & Charts |
 | :--- | :---: | :---: | :--- |
-| **December 2026 — Week 2** | **Round #01** | 18 Dec 2026 | [View Results & Portfolio Analysis](december-2026/week-2/README.md) |
+| **December 2026 — Week 2 (14th–18th)** | **Round #01** | 14th–18th Dec 2026 | [View Results & Portfolio Analysis](2026-december/week-2-(14th-18th)/README.md) |
